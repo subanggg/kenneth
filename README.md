@@ -1,2 +1,1 @@
-# kenneth
-site ni kenneth
+site ni kenneth isip
